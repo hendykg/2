@@ -19,3 +19,22 @@ html
     <p>Bienvenido a la página de Microsoft con información sobre software y soluciones.</p>
 </body>
 </html>
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de página con Open Graph</title>
+    <meta property="og:url" content="https://usuario.github.io/ejemplo-pagina" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ejemplo de página con Open Graph" />
+    <meta property="og:description" content="Esta es una página de ejemplo con meta etiquetas Open Graph para compartir en redes sociales." />
+    <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Ejemplo+Open+Graph" />
+</head>
+<body>
+    <h1>Ejemplo</h1>
+
+</body>
+</html>
